@@ -1,0 +1,36 @@
+# Modelos treinados (muito grandes)
+model.pth
+*.pth
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dados temporários
+temp/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Modelos baixados
+model/
+models/

@@ -1,0 +1,4 @@
+A internet conecta pessoas e sistemas.
+Programação é a arte de resolver problemas.
+Webhooks enviam eventos automaticamente.
+Tiago Lins está criando uma IA local.
